@@ -68,7 +68,7 @@ def score_game(game):
     f4 = avg_session
     f5 = math.log(max(window_slope(daily), 0.1))
 
-    return 1.0 * f1 + 2.0 * f2 + 4.0 * f3 + 0.06 * f4 + 0.5 * f5
+    return 0.48 * f1 + 0.96 * f2 + 8.0 * f3 + 0.058 * f4 + 0.18 * f5
 
 
 def rank(snapshot):
